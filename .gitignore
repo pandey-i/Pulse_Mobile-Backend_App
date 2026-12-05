@@ -1,8 +1,20 @@
+﻿# Node / Backend
 node_modules/
 dist/
 .env
+.env.*
+npm-debug.log*
+
+# Android / Gradle
 android/.gradle/
 android/build/
 android/app/build/
 android/local.properties
 android/.idea/
+*.iml
+*.apk
+*.aab
+
+# OS / Editor
+.DS_Store
+Thumbs.db
