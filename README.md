@@ -12,6 +12,12 @@ Compact full-stack implementation of **Pulse** featuring server-authoritative pe
 
 ---
 
+# Watch Demo Video
+
+  Video Link: https://drive.google.com/file/d/1swhcstFkTgyFWWsnz6cD-GR7FOn8RFJu/view?usp=sharing
+
+---
+
 ## Seeded Test Accounts & Data
 
 | Item | Value |
